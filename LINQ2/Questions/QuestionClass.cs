@@ -100,6 +100,23 @@ namespace LINQ2.Questions
             }
         }
         #endregion
+
+        #region Q8
+        public static void Q8()
+        {
+            var result = Source.ProductList.GroupBy(p => p.Category)
+                                           .Select(g => new
+                                           {
+                                               category = g.Key,
+                                               count = g.Count()
+                                           }).Where(g => g.count > 3);
+            
+            foreach (var item in result)
+            {
+                Console.WriteLine($"{item.category}: {item.count}");
+            }
+        }
+        #endregion
     }
 }
 

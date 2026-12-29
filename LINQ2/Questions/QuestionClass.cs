@@ -53,6 +53,15 @@ namespace LINQ2.Questions
             Console.WriteLine(result ? "ALL products in the Seafood category are in stock" : "Not all seafood products are in stock");
         #endregion
         }
+
+        #region Q5
+        public static void Q5()
+        {
+            int[] ids = { 3, 9, 13, 18 };
+            bool result = ids.Contains(9);
+            Console.WriteLine(result ? "ID 9 is in the list" : "ID 9 is not in the list");
+        }
+        #endregion
     }
 }
 

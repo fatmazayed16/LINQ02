@@ -144,6 +144,14 @@ namespace LINQ2.Questions
             Console.WriteLine(result);
         }
         #endregion
+
+        #region Q11
+        public static void Q11()
+        {
+            var result = Source.ProductList.Max(p => p.UnitPrice);
+            Console.WriteLine($"The highest unit price is: {result}");
+        }
+        #endregion
     }
 }
 

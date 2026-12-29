@@ -117,6 +117,25 @@ namespace LINQ2.Questions
             }
         }
         #endregion
+
+        #region Q9
+        public static void Q9()
+        {
+            var result = from customer in Source.CustomerList 
+                         group customer by customer.Country into g
+                         select new
+                         {
+                             Country = g.Key,
+                             Count = g.Count(),
+                             TotalOrderValue = g.Sum(c => c.Orders.Sum(o => o.Total))
+                         };
+            
+            foreach (var item in result)
+            {
+                Console.WriteLine($"Country {item.Country}: Count {item.Count} - Total Order Value: {item.TotalOrderValue}");
+            }
+        }
+        #endregion
     }
 }
 

@@ -36,7 +36,7 @@ namespace LINQ2.Questions
         #region Q3
         public static void Q3()
         {
-            var result = Source.ProductList.Where(p => p.UnitPrice < 25).OrderBy(p => p.UnitPrice);
+            var result = Source.ProductList.OrderBy(p => p.UnitPrice).TakeWhile(p => p.UnitPrice < 25);
 
             foreach (var product in result)
             {

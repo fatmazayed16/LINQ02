@@ -1,0 +1,48 @@
+﻿using LINQ2.Models;
+using LINQ2.DataSources;
+
+namespace LINQ2.Questions
+{
+    public static class QuestionClass
+    {
+        #region Q1
+        public static void Q1()
+        {
+            var result = Source.ProductList.OrderByDescending(p => p.UnitPrice).Take(3);
+
+            foreach (var product in result)
+            {
+                Console.WriteLine($"{product.ProductName} - {product.UnitPrice}");
+            }
+        }
+        #endregion
+
+        #region Q2
+        public static void Q2()
+        {
+            int pageSize = 5;
+            int pageNumber = 2;
+
+            var result = Source.ProductList.Skip((pageNumber - 1) * pageSize).Take(pageSize);
+
+            foreach (var item in result)
+            {
+                Console.WriteLine(item);
+            }
+        }
+
+        #endregion
+
+        #region Q3
+        public static void Q3()
+        {
+            var result = Source.ProductList.Where(p => p.UnitPrice < 25).OrderBy(p => p.UnitPrice);
+
+            foreach (var product in result)
+            {
+                Console.WriteLine(product);
+            }
+        }
+        #endregion
+    }
+}

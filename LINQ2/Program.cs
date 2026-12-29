@@ -1,0 +1,17 @@
+﻿using LINQ2.Questions;
+
+internal class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("=======================Q1==========================");
+        QuestionClass.Q1();
+
+        Console.WriteLine("=======================Q2==========================");
+        QuestionClass.Q2();
+
+        Console.WriteLine("=======================Q3==========================");
+        QuestionClass.Q3();
+
+    }
+}

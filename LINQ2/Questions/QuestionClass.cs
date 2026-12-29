@@ -44,5 +44,15 @@ namespace LINQ2.Questions
             }
         }
         #endregion
+
+        #region Q4
+        public static void Q4()
+        {
+            var result = Source.ProductList.Where(p => p.Category == "Seafood").All(p => p.UnitsInStock > 0);
+
+            Console.WriteLine(result ? "ALL products in the Seafood category are in stock" : "Not all seafood products are in stock");
+        #endregion
+        }
     }
 }
+

@@ -150,6 +150,9 @@ namespace LINQ2.Questions
         {
             var result = Source.ProductList.Max(p => p.UnitPrice);
             Console.WriteLine($"The highest unit price is: {result}");
+
+            var result2 = Source.ProductList.Min(p => p.UnitPrice);
+            Console.WriteLine($"The lowest unit price is: {result2}");
         }
         #endregion
     }

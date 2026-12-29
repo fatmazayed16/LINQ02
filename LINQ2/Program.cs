@@ -40,7 +40,7 @@ internal class Program
         Console.WriteLine("=======================Q12==========================");
         QuestionClass.Q12();
 
-        //Console.WriteLine("=======================Q13==========================");
-        //QuestionClass.Q13();
+        Console.WriteLine("=======================Q13==========================");
+        QuestionClass.Q13();
     }
 }

@@ -79,6 +79,27 @@ namespace LINQ2.Questions
             }
         }
         #endregion
+
+        #region Q7
+        public static void Q7()
+        {
+            var result = Source.ProductList.GroupBy(p => p.Category)
+                                           .Select(g=> new
+                                           {
+                                               productCategory = g.Key,
+                                               productName = g.Select(p => p.ProductName)
+                                           });
+            foreach (var item in result)
+            {
+                Console.WriteLine($"{item.productCategory}:");
+
+                foreach (var name in item.productName)
+                {
+                    Console.WriteLine($"       {name}");
+                }
+            }
+        }
+        #endregion
     }
 }
 

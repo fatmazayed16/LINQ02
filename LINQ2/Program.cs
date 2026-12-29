@@ -30,5 +30,8 @@ internal class Program
 
         Console.WriteLine("=======================Q9==========================");
         QuestionClass.Q9();
+
+        Console.WriteLine("=======================Q10==========================");
+        QuestionClass.Q10();
     }
 }

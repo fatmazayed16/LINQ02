@@ -136,6 +136,14 @@ namespace LINQ2.Questions
             }
         }
         #endregion
+
+        #region Q10
+        public static void Q10()
+        {
+            var result = Source.ProductList.Sum(p => p.UnitsInStock);
+            Console.WriteLine(result);
+        }
+        #endregion
     }
 }
 

@@ -194,6 +194,21 @@ namespace LINQ2.Questions
             }
         }
         #endregion
+
+        #region Q15
+        public static void Q15()
+        {
+            Dictionary<int, Product> productsDictionary = Source.ProductList.ToDictionary(p => p.ProductID);
+            if (productsDictionary.TryGetValue(18, out Product product))
+            {
+                Console.WriteLine($"Product ID: {product.ProductID}, Name: {product.ProductName}");
+            }
+            else
+            {
+                Console.WriteLine("Product with ID 18 not found.");
+            }
+        }
+        #endregion
     }
 }
 

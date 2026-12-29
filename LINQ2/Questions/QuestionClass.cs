@@ -51,8 +51,8 @@ namespace LINQ2.Questions
             var result = Source.ProductList.Where(p => p.Category == "Seafood").All(p => p.UnitsInStock > 0);
 
             Console.WriteLine(result ? "ALL products in the Seafood category are in stock" : "Not all seafood products are in stock");
-        #endregion
         }
+        #endregion
 
         #region Q5
         public static void Q5()
@@ -60,6 +60,23 @@ namespace LINQ2.Questions
             int[] ids = { 3, 9, 13, 18 };
             bool result = ids.Contains(9);
             Console.WriteLine(result ? "ID 9 is in the list" : "ID 9 is not in the list");
+        }
+        #endregion
+
+        #region Q6
+        public static void Q6()
+        {
+            var result = Source.ProductList.GroupBy(p=> p.Category)
+                                           .Select(g=> new
+                                           {
+                                              category = g.Key,
+                                               count = g.Count(),
+                                           });
+            
+            foreach (var item in result)
+            {
+                Console.WriteLine($"{item.category}: {item.count}");
+            }
         }
         #endregion
     }

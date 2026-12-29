@@ -209,6 +209,22 @@ namespace LINQ2.Questions
             }
         }
         #endregion
+
+        #region Q16
+        public static void Q16()
+        {
+            var result = Source.ProductList.FirstOrDefault(p => p.UnitPrice > 50);
+
+            if (result != null)
+            {
+                Console.WriteLine($"{result.ProductName} - {result.UnitPrice}");
+            }
+            else
+            {
+                Console.WriteLine("No product found.");
+            }
+        }
+        #endregion
     }
 }
 

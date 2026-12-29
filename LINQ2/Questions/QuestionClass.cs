@@ -155,6 +155,17 @@ namespace LINQ2.Questions
             Console.WriteLine($"The lowest unit price is: {result2}");
         }
         #endregion
+
+        #region Q12
+        public static void Q12()
+        {
+            var result = Source.ProductList.Select(p=> p.Category).Distinct();
+            foreach (var category in result)
+            {
+                Console.WriteLine(category);
+            }
+        }
+        #endregion
     }
 }
 

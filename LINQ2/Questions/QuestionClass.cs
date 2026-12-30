@@ -225,6 +225,17 @@ namespace LINQ2.Questions
             }
         }
         #endregion
+
+        #region Q17
+        public static void Q17()
+        {
+            var result = Source.ProductList.FirstOrDefault(p => p.UnitPrice > 500);
+
+            Console.WriteLine(result);
+        }
+        #endregion
+
+
     }
 }
 

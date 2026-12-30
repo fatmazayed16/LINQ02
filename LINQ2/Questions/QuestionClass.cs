@@ -235,6 +235,18 @@ namespace LINQ2.Questions
         }
         #endregion
 
+        #region Q18
+        public static void Q18()
+        {
+            var result = Enumerable.Range(1, 10)
+                                   .Select(x=> $"7 * {x} = {7 * x}");
+
+            foreach (var item in result)
+            {
+                Console.WriteLine(item);
+            }
+        }
+        #endregion
 
     }
 }

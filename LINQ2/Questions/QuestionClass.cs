@@ -259,7 +259,7 @@ namespace LINQ2.Questions
         }
         #endregion
 
-        #region MyRegion
+        #region Q20
         public static void Q20()
         {
             var result = Source.ProductList.Take(3)
@@ -270,6 +270,18 @@ namespace LINQ2.Questions
                 Console.WriteLine(item);
             }
         }
+        #endregion
+
+        #region Q21
+        public static void Q21()
+        {
+            var result = Source.ProductList
+                               .Zip(Source.CustomerList,(p, c) => $"{p.ProductName} === sold to === {c.CustomerName}");
+
+            foreach (var item in result)
+                Console.WriteLine(item);
+        }
+
         #endregion
 
     }

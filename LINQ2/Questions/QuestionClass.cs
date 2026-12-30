@@ -248,6 +248,19 @@ namespace LINQ2.Questions
         }
         #endregion
 
+        #region MyRegion
+        public static void Q19()
+        {
+            var result = Enumerable.Range(1, 30).Where(n => n % 2 == 0);
+            foreach (var item in result)
+            {
+                Console.WriteLine(item);
+            }
+        }
+        #endregion
+
+
+
     }
 }
 
